@@ -4,6 +4,10 @@ Each plugin is versioned on its own ([semantic versioning](https://semver.org)).
 
 ## gitea
 
+### Unreleased
+
+- A plugin icon (`.claude-plugin/icon.png`, 512 by 512), for listing in plugin directories.
+
 ### 0.1.0
 
 - `/gitea:ship`: review the change, run the checks it can affect, integrate with the target
