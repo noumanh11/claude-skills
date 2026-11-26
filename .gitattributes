@@ -1,0 +1,5 @@
+# Keep LF everywhere so SKILL.md front matter and scripts behave the same on every OS.
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.jpg binary

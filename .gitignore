@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+# Personal Claude Code settings for working on this repo
+.claude/settings.local.json

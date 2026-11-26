@@ -1,0 +1,15 @@
+{
+  "name": "claude-skills",
+  "private": true,
+  "description": "Repository tooling for the claude-skills plugin marketplace. Nothing to install.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "new": "node scripts/new.mjs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "{{plugin}}",
+  "version": "0.1.0",
+  "description": "{{description}}",
+  "author": {
+    "name": "Nouman Hafeez",
+    "url": "https://github.com/noumanh11"
+  },
+  "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/{{category}}/{{plugin}}",
+  "repository": "https://github.com/noumanh11/claude-skills",
+  "license": "MIT",
+  "keywords": []
+}

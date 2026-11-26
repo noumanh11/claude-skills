@@ -1,0 +1,23 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Nouman Hafeez",
+    "url": "https://github.com/noumanh11"
+  },
+  "metadata": {
+    "description": "Reusable Claude Code skills for design, frontend, backend, system design, engineering practice and git hosting, built to one shared standard.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "gitea",
+      "source": "./plugins/git/gitea",
+      "description": "Ship work to Gitea or Forgejo: review the change, run the project's real checks, integrate with the base branch, push and open or update one pull request through the API. Never merges or force-pushes.",
+      "version": "0.1.0",
+      "category": "git",
+      "keywords": ["gitea", "forgejo", "codeberg", "pull-request", "git", "review"],
+      "license": "MIT",
+      "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/git/gitea"
+    }
+  ]
+}

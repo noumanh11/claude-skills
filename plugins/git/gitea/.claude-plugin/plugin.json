@@ -1,0 +1,13 @@
+{
+  "name": "gitea",
+  "version": "0.1.0",
+  "description": "Ship work to Gitea or Forgejo: review the change, run the project's real checks, integrate with the base branch, push and open or update one pull request through the API. Never merges or force-pushes.",
+  "author": {
+    "name": "Nouman Hafeez",
+    "url": "https://github.com/noumanh11"
+  },
+  "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/git/gitea",
+  "repository": "https://github.com/noumanh11/claude-skills",
+  "license": "MIT",
+  "keywords": ["gitea", "forgejo", "codeberg", "pull-request", "git", "review"]
+}
