@@ -1,0 +1,21 @@
+{
+  "name": "github",
+  "version": "0.1.0",
+  "description": "Ship work to GitHub or GitHub Enterprise: review the change, run the project's real checks, integrate with the base branch, push (to a fork if needed) and open or update one pull request with gh or the REST API. Never merges or force-pushes.",
+  "author": {
+    "name": "Nouman Hafeez",
+    "url": "https://github.com/noumanh11"
+  },
+  "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/git/github",
+  "repository": "https://github.com/noumanh11/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "github-enterprise",
+    "gh",
+    "pull-request",
+    "git",
+    "review",
+    "fork"
+  ]
+}

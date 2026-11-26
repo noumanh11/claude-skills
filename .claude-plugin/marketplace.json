@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Reusable Claude Code skills for design, frontend, backend, system design, engineering practice and git hosting, built to one shared standard.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -15,9 +15,34 @@
       "description": "Ship work to Gitea or Forgejo: review the change, run the project's real checks, integrate with the base branch, push and open or update one pull request through the API. Never merges or force-pushes.",
       "version": "0.1.0",
       "category": "git",
-      "keywords": ["gitea", "forgejo", "codeberg", "pull-request", "git", "review"],
+      "keywords": [
+        "gitea",
+        "forgejo",
+        "codeberg",
+        "pull-request",
+        "git",
+        "review"
+      ],
       "license": "MIT",
       "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/git/gitea"
+    },
+    {
+      "name": "github",
+      "source": "./plugins/git/github",
+      "description": "Ship work to GitHub or GitHub Enterprise: review the change, run the project's real checks, integrate with the base branch, push (to a fork if needed) and open or update one pull request with gh or the REST API. Never merges or force-pushes.",
+      "version": "0.1.0",
+      "category": "git",
+      "keywords": [
+        "github",
+        "github-enterprise",
+        "gh",
+        "pull-request",
+        "git",
+        "review",
+        "fork"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/noumanh11/claude-skills/tree/main/plugins/git/github"
     }
   ]
 }

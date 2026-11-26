@@ -52,6 +52,7 @@ _Nothing yet. [Add the first one](CONTRIBUTING.md)._
 | Plugin | Skills | What it is for | Version |
 |---|---|---|---|
 | [gitea](plugins/git/gitea) | `/gitea:ship` | Ship work to Gitea or Forgejo: review the change, run the project's real checks, integrate with the base branch, push and open or update one pull request through the API. | 0.1.0 |
+| [github](plugins/git/github) | `/github:ship` | Ship work to GitHub or GitHub Enterprise: review the change, run the project's real checks, integrate with the base branch, push (to a fork if needed) and open or update one pull request with gh or the REST API. | 0.1.0 |
 
 ### System design
 
